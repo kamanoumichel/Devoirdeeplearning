@@ -1,0 +1,8 @@
+checkpoint/
+logs/
+generated/
+models/
+kaggle/
+drive/
+.config/
+sample_data/
